@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?PowerDesigner signature="Workspace" version="15.1.0.2850"?>
+<!-- Veuillez ne pas modifier ce fichier -->
+
+<Workspace>
+	<Local Expanded="Yes">
+		<Model Expanded="Yes" ID="{6BEB8165-7879-4871-8BC3-387B54E89E12}" Loaded="No" Name="ModeleOrienteObjet_1" Type="{18112060-1A4B-11D1-83D9-444553540000}" URL="ModeleOrienteObjet_Robot.moo"/>
+		<Model Expanded="Yes" ID="{3B0C2CF9-2C73-4743-891A-7DF0B42E0C62}" Loaded="No" Name="bft-lab" Type="{18112060-1A4B-11D1-83D9-444553540000}" URL="../bft-lab/docs/architecture/bft-lab.moo"/>
+		<Model Expanded="Yes" ID="{3B0C2CF9-2C73-4743-891A-7DF0B42E0C62}" Loaded="No" Name="bft-lab" Type="{18112060-1A4B-11D1-83D9-444553540000}" URL="../bft-lab/docs/architecture/bft-lab.moo"/>
+		<Model Expanded="Yes" ID="{3B0C2CF9-2C73-4743-891A-7DF0B42E0C62}" Name="bft-lab" Selected="Yes" Type="{18112060-1A4B-11D1-83D9-444553540000}" URL="../bft-lab/docs/architecture/bft-lab.moo"/>
+	</Local>
+	<BrowserModule Name="Référentiel"/>
+</Workspace>
